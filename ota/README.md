@@ -13,4 +13,4 @@
 - `changelog`
 
 Raw URL ??? Updater:
-`https://raw.githubusercontent.com/fere228Github/FerOS-Security/main/ota/ota.json`
+`https://raw.githubusercontent.com/fere228Github/FerOS-Security/master/ota/ota.json`
